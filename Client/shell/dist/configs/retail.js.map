@@ -1,0 +1,1 @@
+{"version":3,"file":"retail.js","sourceRoot":"","sources":["../../configs/retail.ts"],"names":[],"mappings":"AAEA,MAAM,CAAC,MAAM,MAAM,GAAc;IAC/B,GAAG,EAAE,QAAQ;IACb,KAAK,EAAE,oBAAoB;IAC3B,SAAS,EAAE,kBAAkB;IAC7B,aAAa,EAAE,uBAAuB;IACtC,UAAU,EAAE,mDAAmD;IAC/D,WAAW,EAAE,yCAAyC;IACtD,WAAW,EAAE;QACX,kCAAkC;QAClC,uBAAuB;QACvB,uBAAuB;KACxB;CACF,CAAC"}
